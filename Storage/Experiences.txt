@@ -1,0 +1,41 @@
+My journey
+(11/10/2025)
+This is the beginning of my journey. I realized that my coding project all this time
+is bad and is not serious at all. That is why I think of creating a project that I 
+really pour my heart into and being serious with it. Of course I'll intend to dedicate
+a lot of time time into it.
+
+Okay then let's make the Aria project which in a nutshell is AI assistance that utilizes camera
+and microphone for PC device. I start with creating venv for my python and installing necessary libraries such as flask, 
+opencv-python, pillow, and gtts using Pip
+
+I have some problems installing opencv-python and I also realize that my environment is still
+not activated. I feel stres because of this, as I thought I want to use this learning session
+Effectively ; but in the end even installing the libraries consume a lot of time and trail-error.
+I guess I need to do it slowly and do the best that I can, applying all of the knowledge that
+I know and strengthen it.
+
+FInally all of the libraries are installed and are inside of the myenv
+
+Now based on Deepseek learning plan I need to create a code for app.py. But I don't want
+to just passively follow its tutorial, so I decided to ask deepseek to personalize the 
+plan that'll make me learn actively.
+
+Okay my first cameratest.py is succesful although I haven't learn a lot because it is copied
+from google but I'am going to try to understand the code first before moving to the next step
+
+(18/10/2025)
+This is bad, Actually I haven't set up proper venv and github respository. It seems that the hastily done
+something is also bad and in the end make me have to set up all of it again. However, the file that I 
+have created still save tho.
+
+Phew finally done creating venv by watching YT and connect it to Github. It took me around 30 minutes not gonna
+lie, which shows how incompetent I'm right now and how bad my mental models about coding are. My foundation and
+understanding of github, VS Code, Python, and other terms need to be strenghten. I also understand not to
+overestimate my ability and do something quickly. I need to slow down and make it structured and clean enough so
+that I can understand it (the principle behind it). Remember, if I couldn't do it today then send them on tomorrow.
+Better than being unrealistic and set impossible goal tho?
+
+(20/10/2025)
+The camera isn't working I don't know why. It seems there is something wrong with my code. The solution is
+changing the file name into app.py, save the files, and correct the mjpeg code syntax.
